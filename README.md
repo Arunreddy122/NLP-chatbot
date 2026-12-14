@@ -22,7 +22,8 @@ NLP-chatbot/
 │   └── vectorizer.pkl      # Text vectorizer used by app.py
 ├── static/
 │   └── styles.css          # Stylesheet for the web interface
-└── templates/              # HTML templates (expects index.html for the / route)
+└── templates/
+    └── index.html          # Chat web interface template
 ```
 
 ## Tech Stack
@@ -45,10 +46,10 @@ NLP-chatbot/
    ```
 
 3. **Run the Flask app:**
-   Ensure `templates/index.html` is present for the `/` route, then start the server:
    ```bash
    python app.py
    ```
+   Then open `http://127.0.0.1:5000` in your browser.
 
 4. **Explore or retrain the model:**
    Open `Chatbot.ipynb` in Jupyter Notebook or JupyterLab to inspect preprocessing, synonym augmentation, and PyTorch model training.
